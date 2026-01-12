@@ -1,0 +1,84 @@
+{
+  "name": "@rodinshrestha/prettier-config",
+  "version": "1.0.0",
+  "description": "Shared Prettier configuration for React, Next.js, React Native, Laravel, WordPress, and Vanilla JS projects",
+  "author": "Rodin Shrestha",
+  "license": "ISC",
+  "homepage": "https://github.com/rodinshrestha/prettier-config#readme",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./react": {
+      "types": "./index.d.ts",
+      "default": "./react.js"
+    },
+    "./next": {
+      "types": "./index.d.ts",
+      "default": "./next.js"
+    },
+    "./react-native": {
+      "types": "./index.d.ts",
+      "default": "./react-native.js"
+    },
+    "./laravel": {
+      "types": "./index.d.ts",
+      "default": "./laravel.js"
+    },
+    "./vanilla": {
+      "types": "./index.d.ts",
+      "default": "./vanilla.js"
+    },
+    "./wordpress": {
+      "types": "./index.d.ts",
+      "default": "./wordpress.js"
+    }
+  },
+  "keywords": [
+    "prettier",
+    "prettier-config",
+    "config",
+    "react",
+    "nextjs",
+    "react-native",
+    "laravel",
+    "wordpress",
+    "vanilla-js",
+    "code-style",
+    "formatter"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rodinshrestha/prettier-config.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rodinshrestha/prettier-config/issues"
+  },
+  "peerDependencies": {
+    "prettier": ">=2.0.0"
+  },
+  "dependencies": {
+    "@shufo/prettier-plugin-blade": "^1.16.1",
+    "@trivago/prettier-plugin-sort-imports": "^6.0.2",
+    "prettier-plugin-tailwindcss": "^0.7.2"
+  },
+  "devDependencies": {
+    "prettier": "^3.7.4"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "index.js",
+    "react.js",
+    "next.js",
+    "react-native.js",
+    "laravel.js",
+    "vanilla.js",
+    "wordpress.js",
+    "README.md"
+  ]
+}
